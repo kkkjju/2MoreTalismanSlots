@@ -1,0 +1,14 @@
+Prepare • GPL-3.0-or-later • see COPYING.txt
+Windows x64, .NET SDK 10, Smithbox 3.0.0
+https://github.com/vawser/Smithbox/releases
+https://dotnet.microsoft.com/en-us/download/dotnet/10.0
+
+Source 폴더에서 아래 명령의 경로를 Smithbox 실제 위치로 바꿔 빌드해 주세요.
+Build in Source. Replace the example folder with your local Smithbox root.
+
+dotnet build Prepare.csproj --no-incremental -c Release -p:Smithbox="D:\Tools\Smithbox-3.0.0"
+
+Changes.json is the edition-specific resource embedded at build time. Keep it with the matching project. Copy Prepare.exe, Prepare.dll, Prepare.deps.json and Prepare.runtimeconfig.json from bin\Release\net10.0-windows to a fresh directory beside Files and readme.txt.
+Prepare uses local Smithbox libraries including Andre.IO and Andre.SoulsFormats. See the original distribution for their notices. No Smithbox binaries are supplied here.
+The preparation program source is offered under GPL v3 or later, without warranty. This notice does not grant rights to the game, other software, game-derived data or the two slot plugins. OpenAI Codex was used to develop this utility and documentation.
+준비 프로그램 코드의 라이선스는 GPL 3.0 이상이며 게임 자료, 타사 도구 또는 슬롯 DLL에 대한 재배포 허가를 포함하지 않습니다.

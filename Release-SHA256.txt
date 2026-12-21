@@ -1,0 +1,15 @@
+Local RC1 release archives and compiled files within them
+
+Instant / Nexus file 54573 / 411813 bytes
+c68d8e44e2a446779792f501234764c7283092d11084fd62e445eb26baac24c2  2MoreTalismanSlots-Instant-1.0.0-rc1.zip
+3afa806d0b58b52f8ed707872465a7098851841a25bad580ac8d3ef04b10fa7b  Files/talismans/Install/Slots/Default/ER6SlotEquipMode.dll
+61284ea0c3dfbddf771a1a616fb55284230c7623f98d23bf12f616614a6ca3cd  Files/talismans/Install/Slots/Default/ER6SlotWeightTrace.dll
+d7250214fc4394f841b8ca49010268296619f89ccd714921cedb21800265b8e3  Prepare.dll
+0c6c5864995db7e9f60bdeb565ab08cb2e9c77aeb4dbc94dcf2f1510921fa7f2  Prepare.exe
+
+Quest / Nexus file 54574 / 758167 bytes
+269f12d6efda7ed7cb45588b6e414ac3850c192132e017f072ce1485f4d70294  2MoreTalismanSlots-Quest-1.0.0-rc1.zip
+3afa806d0b58b52f8ed707872465a7098851841a25bad580ac8d3ef04b10fa7b  Files/talismans/Install/Slots/Quest/ER6SlotEquipMode.dll
+61284ea0c3dfbddf771a1a616fb55284230c7623f98d23bf12f616614a6ca3cd  Files/talismans/Install/Slots/Quest/ER6SlotWeightTrace.dll
+650312cb05927d6738adaabd974bd8932a28ba4026c7c007e528c8e55e84d0aa  Prepare.dll
+0c6c5864995db7e9f60bdeb565ab08cb2e9c77aeb4dbc94dcf2f1510921fa7f2  Prepare.exe
