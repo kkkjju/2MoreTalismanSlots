@@ -1,0 +1,8 @@
+#data0
+/menu/02_010_equiptop.gfx
+#data1
+#data2
+#data3
+#dlc
+#sd
+#sd_dlc02

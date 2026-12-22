@@ -1,0 +1,30 @@
+﻿Setup RC2.1 · Windows x64 · GPL-3.0-or-later
+Installation does not require a development kit, a Smithbox installation, PowerShell or a preinstalled .NET runtime.
+개발용 빌드 안내입니다. 설치할 때에는 상위 폴더의 Setup.exe만 실행하세요.
+
+Rebuild this edition from Source while keeping its sibling Libraries folder.
+Use the .NET SDK with net10.0-windows support (tested with SDK 11.0.101 and Windows Desktop targeting packs 10.0.16).
+The project selects Windows x64 and self-contained .NET 10.0.16. Use the official NuGet feed for matching runtime packs.
+각 판의 Source 폴더에서 아래 명령을 실행하세요. 상위의 Libraries와 Files 폴더를 유지하세요.
+SDK와 대상 런타임 패키지는 개발용 PC에서만 필요합니다.
+
+dotnet publish Setup.csproj -c Release -o build
+
+Place build\Setup.exe beside Files, Libraries, Notices, Source and readme.txt in a fresh test folder.
+빌드한 Setup.exe를 새 시험 폴더에 위 자료와 함께 두세요. 배포할 때는 obj, build와 bin을 제외해 주세요.
+The Windows desktop runtime uses its standard per-user temporary extraction area. Do not ship generated Ready directories.
+Setup.exe --auto uses Steam discovery. Use --game "path to Game" to choose an installation explicitly.
+Spirit editions additionally support --appearance "path to spirits" for the three excluded, matching personal files.
+Exit status 0 means the output passed verification, 1 an error, 2 cancel, 64 invalid arguments. The tool does not start the game.
+
+RC2 changes to the RC1 preparation utility
+The new entry point in Runner.cs validates local inputs and writes a new Ready directory only after verification.
+GameDiscovery.cs reads local Steam locations. Dialog.cs provides the English/Korean window.
+Prepare.cs retains the existing edition-specific operations and output checks. Paths now resolve against Libraries.
+Changes.json describes the edition's operations and hashes. The small route list in Libraries is built from required
+input paths for this edition. It replaces the general-purpose game dictionary. No Smithbox application is launched.
+This code uses the Andre components from Smithbox 3.0.0. Their notices and source locations are supplied alongside.
+For the complete upstream source of those components, including build configuration, use the following exact snapshot.
+https://github.com/vawser/Smithbox/archive/9a20a59f5d363b84393fd1553ed5bc698a7ede13.zip
+See COPYING.txt, ../Notices/Components and ../Notices/ThirdParty. This license applies to the setup utility.
+Game data and other separately licensed components retain their respective terms.

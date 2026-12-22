@@ -1,3 +1,16 @@
+# 2 More Talisman Slots
+
+This repository contains source and build instructions for review. It does not contain playable downloads.
+
+| Version | Review materials |
+| --- | --- |
+| [RC2.1](RC2.1/README.md) | Offline setup for Instant and Quest, updated weight plugin, [candidate checksums](RC2.1/SHA256.txt) |
+| [RC1](https://github.com/kkkjju/2MoreTalismanSlots/tree/92b70a3040452a4c60f4561c99bb514f92080548) | Original Nexus files 54573 and 54574. Use this pinned revision for the original submission. |
+
+RC2.1의 설치 도구와 중량 모듈은 [RC2.1](RC2.1/) 폴더에서 확인하실 수 있습니다. 기존 RC1 검토 자료는 아래에 그대로 보관했습니다.
+
+---
+
 # 2 More Talisman Slots · 1.0.0 RC1
 
 Source for manual review of the [ELDEN RING mod](https://www.nexusmods.com/eldenring/mods/12020?tab=files), Instant (54573) and Quest (54574). Use this tree to inspect and build the software. No game launch or game installation is required to compile it.

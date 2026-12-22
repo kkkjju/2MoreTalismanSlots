@@ -1,0 +1,70 @@
+﻿Third-party libraries used by the preparation utility
+준비 프로그램의 외부 라이브러리 고지
+
+These eight libraries were checked against the official NuGet package
+entries listed below. The accompanying license and notice files retain the
+upstream text. Keep this folder with any copies of those libraries.
+Separate notices cover Smithbox/Andre, the .NET runtime and mod components.
+
+아래 8개 라이브러리는 공식 NuGet 패키지의 해당 파일과 일치합니다.
+재배포하실 때 라이브러리와 함께 이 폴더의 라이선스와 고지문을 보관해 주세요.
+Smithbox/Andre, .NET 실행 환경, 모드 구성 요소에는 별도 고지가 적용됩니다.
+
+1. BouncyCastle.Cryptography.dll 2.6.2 | MIT
+   Copyright (c) 2000-2025 The Legion of the Bouncy Castle Inc.
+   https://www.nuget.org/packages/BouncyCastle.Cryptography/2.6.2
+   https://github.com/bcgit/bc-csharp/tree/b4f2f6ad76bcd1f11f365ee50cc7447fbce79077
+   lib/net6.0/BouncyCastle.Cryptography.dll
+   BouncyCastle.Cryptography-LICENSE.txt (package LICENSE.md)
+
+2. CommunityToolkit.HighPerformance.dll 8.4.2 | MIT
+   Copyright © .NET Foundation and Contributors
+   https://www.nuget.org/packages/CommunityToolkit.HighPerformance/8.4.2
+   https://github.com/CommunityToolkit/dotnet/tree/35dfe7b12da0e64384bfaec7ebc0883196a89f9f
+   lib/net8.0/CommunityToolkit.HighPerformance.dll
+   CommunityToolkit-LICENSE.txt (package License.md)
+   CommunityToolkit-ThirdPartyNotices.txt (package ThirdPartyNotices.txt)
+
+3. DotNext.dll, DotNext.IO.dll, DotNext.Unsafe.dll 6.3.0 | MIT
+   Copyright © .NET Foundation and Contributors
+   https://www.nuget.org/packages/DotNext/6.3.0
+   https://www.nuget.org/packages/DotNext.IO/6.3.0
+   https://www.nuget.org/packages/DotNext.Unsafe/6.3.0
+   https://github.com/dotnet/dotNext/tree/6386e20cf7fa9a34864ef23181be137fb8288994
+   lib/net10.0/DotNext.dll
+   lib/net10.0/DotNext.IO.dll
+   lib/net10.0/DotNext.Unsafe.dll
+   DotNext-LICENSE.txt (LICENSE at the above source revision)
+
+4. System.IO.Hashing.dll 10.0.7 | MIT
+   © Microsoft Corporation. All rights reserved.
+   Copyright (c) .NET Foundation and Contributors
+   https://www.nuget.org/packages/System.IO.Hashing/10.0.7
+   https://github.com/dotnet/dotnet/tree/b16286c2284fecf303dbc12a0bb152476d662e44/src/runtime
+   lib/net10.0/System.IO.Hashing.dll
+   System.IO.Hashing-LICENSE.txt (src/runtime/LICENSE.TXT at the above revision)
+   System.IO.Hashing-ThirdPartyNotices.txt (package THIRD-PARTY-NOTICES.TXT)
+
+5. ZstdNet.dll 1.5.7 | BSD-3-Clause
+   Copyright (c) 2016-2026, SKB Kontur
+   https://www.nuget.org/packages/ZstdNet/1.5.7
+   https://github.com/skbkontur/ZstdNet/tree/04902458f73940a2163c330b4c412852ac53ade0
+   lib/netstandard2.1/ZstdNet.dll
+   ZstdNet-LICENSE.txt (package LICENSE)
+
+6. libzstd.dll 1.5.7 | BSD-3-Clause
+   Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+   https://github.com/facebook/zstd/tree/v1.5.7
+   https://www.nuget.org/packages/ZstdNet/1.5.7
+   runtimes/win-x64/native/libzstd.dll
+   libzstd-LICENSE.txt (package runtimes/LICENSE)
+
+SHA-256 | Verified library files
+E5EEAF6D263C493619982FD3638E6135077311D08C961E1FE128F9107D29EBC6  BouncyCastle.Cryptography.dll
+196607C6D4D704B5EE95C80F8E3CD799595B7D8A08108701894C211B138D2839  CommunityToolkit.HighPerformance.dll
+331ED784DE5BDB631CE2B89AEAECC91D1CDF3EC72ED9A2F93138DF55DF474C35  DotNext.dll
+6F120CC5D0347CED6A772041D553FF05B458303B650D90C6048B80A433FBE368  DotNext.IO.dll
+0D192D85F00BE13B34578B704BE8B2F06B53B70C4A48D6EA815656CD20567933  DotNext.Unsafe.dll
+89BCA20B4C22C5A5300CE382451BC19E8852D52A41EC2DD8E7F0B60F729987E1  libzstd.dll
+8FF9E385888ED0211E3309E46CA5593BBD55BE37151B754A5C0B8223D1920DF2  System.IO.Hashing.dll
+573CFC1CBB3A71B796ADCA4865C293970EBBB8CCAA4C767C2D13A3979AF24F98  ZstdNet.dll

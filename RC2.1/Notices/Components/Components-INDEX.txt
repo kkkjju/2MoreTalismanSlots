@@ -1,0 +1,97 @@
+﻿Component notices and source access
+구성 요소 고지와 소스 받는 방법
+
+The source and build instructions for the setup utility are in the Source
+folder at the root of the package. Keep these files and all notices with
+the package. The licenses below apply to the named components. They do
+not grant rights to any video game or third-party artwork.
+
+설치 도구의 소스와 빌드 안내는 압축 파일 최상위의 Source 폴더에서
+확인하실 수 있습니다. 소스와 고지문을 함께 보관해 주세요.
+아래 조건은 각 구성 요소에 적용됩니다. 게임 자료와 다른 제작자의
+창작물을 이용할 권한은 별도로 확인하셔야 합니다.
+
+1. Smithbox 3.0.0 / Andre
+
+Andre.Core.dll
+Andre.Formats.dll
+Andre.IO.dll
+Andre.SoulsFormats.dll
+
+These four libraries come from the Smithbox 3.0.0 release. This is a
+subset of the upstream project. The original Smithbox notices also list
+components of the full editor. No installation of the editor is needed
+to read these notices or to download the corresponding source.
+
+Smithbox 3.0.0 배포본에서 가져온 위 라이브러리 4개를 사용합니다.
+원본 고지문에는 편집기 전체에만 쓰이는 구성 요소도 나옵니다.
+아래 소스 ZIP에는 해당 버전의 프로젝트와 빌드 파일이 있습니다.
+압축을 풀고 src/Andre에서 라이브러리 소스를 확인하실 수 있습니다.
+
+Copyright (C) 2025-2026 Vawser and Smithbox contributors
+Smithbox notice, GNU GPL v3 or later — Licenses/Smithbox/LICENSE.txt
+SoulsFormats, Copyright © Joseph Anderson 2019
+GNU GPL v3 text — Licenses/SoulsFormats/LICENSE.txt
+DSMapStudio, Copyright (c) 2018 Katalash, Meowmaritus
+MIT terms — Licenses/DSMS/LICENSE.txt
+Upstream component notices — Licenses/THIRD-PARTY-NOTICES.txt
+Other library notices — ../ThirdParty/ThirdParty-INDEX.txt
+
+Corresponding source and build files (ZIP, free of charge)
+전체 소스 및 빌드 파일 무료 다운로드
+https://github.com/vawser/Smithbox/archive/9a20a59f5d363b84393fd1553ed5bc698a7ede13.zip
+
+Release and exact revision / 배포판과 해당 소스 버전
+https://github.com/vawser/Smithbox/releases/tag/3.0.0
+https://github.com/vawser/Smithbox/tree/9a20a59f5d363b84393fd1553ed5bc698a7ede13
+src/Andre/Andre.Core
+src/Andre/Andre.Formats
+src/Andre/Andre.IO
+src/Andre/SoulsFormats
+
+If you redistribute the binaries over a network, provide clear directions
+to the corresponding source next to the binary download and maintain
+equivalent access at no additional charge. See GPL v3 section 6(d).
+If an upstream link stops working, notify the distributor through the
+download page so they can supply another location for the exact revision.
+
+온라인으로 재배포하실 때에는 바이너리 다운로드 위치에 해당 소스를
+받는 방법을 명시하시고, 추가 비용 없이 동등하게 접근할 수 있는
+상태를 유지해 주세요. 자세한 내용은 GPL 제3판 제6조 (d)를 참고해
+주세요. 링크가 작동하지 않으면 해당 배포처에 같은 버전의 소스
+다운로드 위치를 요청하실 수 있습니다.
+
+2. Microsoft .NET runtime for Windows x64 / Windows x64용 실행 환경
+
+Microsoft.NETCore.App.Runtime.win-x64 10.0.16
+Microsoft.WindowsDesktop.App.Runtime.win-x64 10.0.16
+© Microsoft Corporation. All rights reserved.
+Copyright (c) .NET Foundation and Contributors
+MIT license / MIT 라이선스
+
+Package licenses and notices / 패키지에 포함된 고지
+NETCore-LICENSE.txt
+NETCore-ThirdPartyNotices.txt
+WindowsDesktop-LICENSE.txt
+https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.16
+https://www.nuget.org/packages/Microsoft.WindowsDesktop.App.Runtime.win-x64/10.0.16
+
+Source revision of both packages / 두 패키지의 소스 버전
+https://github.com/dotnet/dotnet/tree/70751fcf866e05a69b085a8d9e233b5da81aef80
+
+Additional notices from that revision / 해당 소스 버전의 추가 고지
+winforms-ThirdPartyNotices.txt
+https://github.com/dotnet/dotnet/blob/70751fcf866e05a69b085a8d9e233b5da81aef80/src/winforms/THIRD-PARTY-NOTICES.TXT
+wpf-ThirdPartyNotices.txt
+https://github.com/dotnet/dotnet/blob/70751fcf866e05a69b085a8d9e233b5da81aef80/src/wpf/THIRD-PARTY-NOTICES.TXT
+
+SHA-256 | Smithbox 3.0.0 library files / 라이브러리 파일
+71F6E51BDD15607654E16922B160765D23E0003BD74F572886F2F47C6E185CD5  Andre.Core.dll
+FB4EA4C5E445514360980E4D07E6DCD6896A9DCFC7FB3F56C379310FA1DCC624  Andre.Formats.dll
+17E5EED2AE480C0661A3DE810F7B870B511B87E4B040343C982196CE37480499  Andre.IO.dll
+1DD8AFD9654E0EA3343F844BFBCB505322CA7EC52E39DAFBBA5890189BA6AEC7  Andre.SoulsFormats.dll
+
+Additional Smithbox native library / Smithbox 추가 라이브러리
+bhd5_decrypt_rust.dll — Smithbox-Native-Notices.txt
+See the supplement for source links and all 18 Rust dependency notices.
+소스 위치와 의존성 18개의 고지문은 위 문서에서 확인하실 수 있습니다.

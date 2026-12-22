@@ -1,0 +1,15 @@
+#data0
+/event/common.emevd.dcx
+/event/m11_10_00_00.emevd.dcx
+/menu/02_010_equiptop.gfx
+/msg/engus/item_dlc02.msgbnd.dcx
+/msg/engus/menu_dlc02.msgbnd.dcx
+/msg/korkr/item_dlc02.msgbnd.dcx
+/msg/korkr/menu_dlc02.msgbnd.dcx
+/script/talk/m11_10_00_00.talkesdbnd.dcx
+#data1
+#data2
+#data3
+#dlc
+#sd
+#sd_dlc02
